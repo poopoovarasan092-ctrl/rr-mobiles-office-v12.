@@ -4,9 +4,9 @@ export const DB_NAME = 'rr-mobiles-offline-v12';
 export const TABLES = [
   'customers','products','bills','repairs','purchases','expenses',
   'credit_payments','loyalty_transactions','service_transactions',
-  'accounts','account_transactions','recycle_bin'
+  'accounts','account_transactions','recycle_bin','orders'
 ];
-const DB_VERSION = 2;
+const DB_VERSION = 3;
 let dbPromise;
 function db(){
   if(!dbPromise) dbPromise=new Promise((resolve,reject)=>{
